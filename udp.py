@@ -74,7 +74,7 @@ default_emote_id = 909000001
 admin_uids = [3074306062, 5853144564]
 accept_all_team_invite = True
 auto_accept_friend = True
-target_clan_id = 3107067485
+target_clan_id = 3108375513
 
 game_version = None 
 release_version = None 

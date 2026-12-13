@@ -22,7 +22,7 @@ ACCOUNTS_FILE  = os.path.join(os.path.dirname(__file__), "accounts.json")
 CONFIG_FILE    = os.path.join(os.path.dirname(__file__), "config.json")
 BOT_SCRIPT     = os.path.join(os.path.dirname(__file__), "udp.py")
 
-DEFAULT_CLAN_ID = 3107067485
+DEFAULT_CLAN_ID = 3108375513
 
 # ── Global bot process state ───────────────────────────────────────────────────
 bot_process: subprocess.Popen | None = None
